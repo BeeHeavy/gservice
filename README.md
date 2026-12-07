@@ -3,3 +3,5 @@
 Обновляет данные в начале каждого часа, либо по двойной мышке на иконке в трее, либо по первому пункту контекстного меню
 
 Написана на FreePascal/Lazarus
+
+Установочный файл https://github.com/BeeHeavy/gservice/blob/main/gservicesetup.exe
