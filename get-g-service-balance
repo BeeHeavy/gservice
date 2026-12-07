@@ -1,0 +1,8 @@
+#!/bin/perl
+
+$_ = `curl -s https://www.g-service.ru`;
+if(/text_balance.*?([\-\.\d]+)/) {
+  $b = $1;
+  $ls = /balance-text.*?\s(\d+)/ ? " of $1" : '';
+  print "Balance$ls: $b\n" }
+else { print "Can't get balance\n" }
