@@ -5,3 +5,4 @@
 Написана на FreePascal/Lazarus
 
 Установочный файл https://github.com/BeeHeavy/gservice/blob/main/gservicesetup.exe
+Простейший скрипт (камандная строка) под Linux: https://github.com/BeeHeavy/gservice/blob/main/get-g-service-balance
